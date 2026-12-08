@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNPJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CNPJ</h1>
+        <form action="cnpjform">
+            <div>
+                <label for="cnpj">Informe seu CNPJ:</label>
+                <input type="text" id="cnpjinput" placeholder=" Ex: 00.000.000/0000-00">
+            </div>
+            <div>
+                <label for="razao_social">Razão Social:</label>
+                <input type="text" id="razao_social">
+            </div>
+            <div>
+                <label for="nome_fantasia">Nome Fantasia:</label>
+                <input type="text" id="nome_fantasia">
+            </div>
+            <div>
+                <label for="situacao_cadastral">Situacao Cadastral:</label>
+                <input type="text" id="situacao_cadastral">
+            </div>
+            <div>
+                <label for="data_inicio_atividade">Data de Início:</label>
+                <input type="text" id="data_inicio_atividade">
+            </div>
+            <div>
+                <label for="cnae_principal">CNAE Principal:</label>
+                <input type="text" id="cnae_principal">
+            </div>
+            <div>
+                <label for="codigo_natureza_juridica">Código Natureza Jurídica:</label>
+                <input type="text" id="codigo_natureza_juridica">
+            </div>
+            <div>
+                <label for="natureza_juridica">Natureza Jurídica:</label>
+                <input type="text" id="natureza_juridica">
+            </div>
+            <div>
+                <label for="uf">UF:</label>
+                <input type="text" id="uf">
+            </div>
+            <div>
+                <label for="municipio">Munícipio:</label>
+                <input type="text" id="municipio">
+            </div>
+            <div>
+                <label for="porte_empresa">Porte Empresa:</label>
+                <input type="text" id="porte_empresa">
+            </div>
+            <div id="resultado"></div>
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">Buscar</button>
+                <button type="submit" id="btnlimpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
